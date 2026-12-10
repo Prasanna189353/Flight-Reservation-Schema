@@ -1,4 +1,5 @@
-
+#FULL NAME :PRASANNAKUMAR S H
+#INTERN ID : CIS1073
 
 
 # Flight Reservation System – SQL Project
@@ -39,18 +40,6 @@ The project consists of five main tables:
 - RIGHT JOIN
 - FULL OUTER JOIN
 - Multiple table JOINs
-
-## Project Structure
-
-```text
-Flight-Reservation-System/
-│
-├── 01_create_tables.sql
-├── 02_insert_records.sql
-├── 03_basic_queries.sql
-├── 04_joins.sql
-└── README.md
-```
 
 ## How to Run the Project
 
